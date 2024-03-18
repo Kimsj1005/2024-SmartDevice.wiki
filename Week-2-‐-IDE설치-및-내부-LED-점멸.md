@@ -30,3 +30,7 @@ esp32를 검색하고 나온 보드매니저를 설치
 ## ③ ESP32 연결
 
 ### 1) ESP32 보드 설정
+도구 -> 보드 -> esp32 -> ESP32 Dev Module
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/765355e1-e88d-46af-bc6d-f40becec6d55)  
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/b805f466-7c39-43d9-bcd3-ccc73d9a0fe7)  
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/e609528c-aff9-4ac9-8637-35bc293c837b)  
