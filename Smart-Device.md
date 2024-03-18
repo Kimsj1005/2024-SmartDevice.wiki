@@ -1,1 +1,0 @@
-2024 smart device report
