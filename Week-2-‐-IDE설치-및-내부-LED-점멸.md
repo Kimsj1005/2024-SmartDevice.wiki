@@ -58,8 +58,5 @@ LED_BUILTIN 이 선언되지 않은 오류이니 선언해줌
 
 코드 실행  
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/9479fce9-06c7-4909-b695-c1cc677ba798)  
-https://github.com/Kimsj1005/kimsj1005/assets/104879166/6d80ca65-ab59-4218-a21c-bd6215de2e1d  
+https://github.com/Kimsj1005/kimsj1005/assets/104879166/4f069924-b19d-463d-a021-9dbc2a799403  
 해결완료
-
-https://github.com/Kimsj1005/kimsj1005/assets/104879166/4f069924-b19d-463d-a021-9dbc2a799403
-
