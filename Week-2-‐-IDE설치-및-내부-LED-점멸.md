@@ -27,3 +27,6 @@ esp32를 검색하고 나온 보드매니저를 설치
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/f64fb05c-d2b7-477c-bf0a-57d672ca66d9)  
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/f6d4ac35-4000-4b99-ab52-6077398abcd8)  
 
+## ③ ESP32 연결
+
+### 1) ESP32 보드 설정
