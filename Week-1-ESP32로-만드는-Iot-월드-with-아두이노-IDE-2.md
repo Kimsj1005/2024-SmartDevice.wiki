@@ -23,4 +23,8 @@ IoT프로젝트와 관련된 다양한 애플리케이션에 널리 사용되며
 #### ⑤ 개발도구 및 지원 : Aduino와 호환 가능
 
 ## ESP32 개발도구
-_5_
+|개발 도구 이름|사용 언어|제공사|
+|Arduino IDE|C, C++|Arduino|
+|ESP-IDF|C, C++|Espressif Systems|
+|MicroPython IDE|Python|MicroPython|
+|PlatformIO|C++, Python, and others|PlatformIO|
