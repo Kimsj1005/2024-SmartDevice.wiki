@@ -42,6 +42,6 @@ esp32를 검색하고 나온 보드매니저를 설치
 ### 3) 내부 LED 점멸
 IDE에 코드 입력  
 파일 -> 예제 -> 01Basic -> Blink  
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/43b27e49-2996-465f-9d12-9e042da19917)  
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/9d78eeed-199f-46aa-bf3f-86d6a6e93d27)  
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/43b27e49-2996-465f-9d12-9e042da19917)
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/9d78eeed-199f-46aa-bf3f-86d6a6e93d27)
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/c8e6e2ec-16cd-433d-8498-0b23fb589c62)  
