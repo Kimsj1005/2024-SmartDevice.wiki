@@ -18,12 +18,12 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 ### 2) 추가 보드 관리자 URL 입력하기 
 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json  
-위 URL을 아래 사진과 같이 입력하기
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/9ef2f92c-633c-4a80-8c44-fb5aa823ddc6)
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/79d5eeb5-5364-41e7-a713-0b2802e08d6b)
+위 URL을 아래 사진과 같이 입력하기  
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/9ef2f92c-633c-4a80-8c44-fb5aa823ddc6)  
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/79d5eeb5-5364-41e7-a713-0b2802e08d6b)  
 
 ### 3) 보드 매니저 설치하기
-esp32를 검색하고 나온 보드매니저를 설치
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/f64fb05c-d2b7-477c-bf0a-57d672ca66d9)
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/f6d4ac35-4000-4b99-ab52-6077398abcd8)
+esp32를 검색하고 나온 보드매니저를 설치  
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/f64fb05c-d2b7-477c-bf0a-57d672ca66d9)  
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/f6d4ac35-4000-4b99-ab52-6077398abcd8)  
 
