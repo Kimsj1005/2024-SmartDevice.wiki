@@ -16,8 +16,8 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 ### 1) 아두이노 IDE 열기
 
-### 2) 추가 보드 관리자 URL 입력하기
-https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json
+### 2) 추가 보드 관리자 URL 입력하기 
+https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json ;
 위 URL을 아래 사진과 같이 입력하기
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/9ef2f92c-633c-4a80-8c44-fb5aa823ddc6)
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/79d5eeb5-5364-41e7-a713-0b2802e08d6b)
