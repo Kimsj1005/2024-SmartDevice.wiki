@@ -44,3 +44,6 @@ IDE에 코드 입력
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/43b27e49-2996-465f-9d12-9e042da19917)
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/9d78eeed-199f-46aa-bf3f-86d6a6e93d27)
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/c8e6e2ec-16cd-433d-8498-0b23fb589c62)  
+
+-> 버튼을 눌러 코드 실행  
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/a4834454-40a8-410d-adc8-c6c28907a5cb)  
