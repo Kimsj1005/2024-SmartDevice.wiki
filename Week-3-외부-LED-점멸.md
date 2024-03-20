@@ -1,4 +1,5 @@
 ## 외부 LED 연결을 위한 ESP32 세팅
-![20240320_154923](https://github.com/Kimsj1005/kimsj1005/assets/104879166/6cf64293-6d7d-4739-a16a-76168de61f3d)
-![20240320_155118](https://github.com/Kimsj1005/kimsj1005/assets/104879166/fdaeeab2-84e7-4270-824e-cc4ad99e14d2)
-![20240320_154930](https://github.com/Kimsj1005/kimsj1005/assets/104879166/cae2643e-1e2a-4750-a404-a38b0584f4e4)
+![20240320_154923](https://github.com/Kimsj1005/kimsj1005/assets/104879166/6cf64293-6d7d-4739-a16a-76168de61f3d)  
+![20240320_155118](https://github.com/Kimsj1005/kimsj1005/assets/104879166/fdaeeab2-84e7-4270-824e-cc4ad99e14d2)  
+![20240320_154930](https://github.com/Kimsj1005/kimsj1005/assets/104879166/cae2643e-1e2a-4750-a404-a38b0584f4e4)  
+SVG 위치에 맞게 보드와 LED를 선으로 연결
