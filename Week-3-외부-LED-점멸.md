@@ -4,4 +4,5 @@
 ![20240320_155455](https://github.com/Kimsj1005/kimsj1005/assets/104879166/5036dc65-f577-4fa1-95e2-10a11de1194f)  
 SVG 위치에 맞게 보드와 LED를 선으로 연결
 
-
+## 외부 LED 점멸을 위한 코드 작성
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/7154c71d-8987-4233-a1b2-25d60c087ccf)  
