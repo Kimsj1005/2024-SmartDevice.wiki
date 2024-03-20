@@ -13,3 +13,6 @@ SVG 위치에 맞게 보드와 LED를 선으로 연결
 **delay(1000);** -> 1초 대기  
 **digitalWrite(ledPin, LOW);** -> LED 불 끄기  
 **delay(1000);** -> 1초 대기  
+
+https://github.com/Kimsj1005/kimsj1005/assets/104879166/186aaa41-3136-4408-b8da-666060d8aab0
+
