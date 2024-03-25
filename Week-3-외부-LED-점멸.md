@@ -29,3 +29,9 @@ https://github.com/Kimsj1005/kimsj1005/assets/104879166/8ef8232c-673d-4e03-8036-
 ### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/a380beb1-7c02-48cd-9989-44ffd106f6c9
 
+
+
+
+## ADC란
+ADC란 Analog-to-Digital Converter(아날로그 디지털 변환회로)의 약자이다.  
+연속적인 아날로그 신호를 0과 1로 구성된 디지털 신호로 변환하는 칩이다.
