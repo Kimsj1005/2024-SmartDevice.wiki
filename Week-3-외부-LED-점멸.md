@@ -21,3 +21,11 @@ https://github.com/Kimsj1005/kimsj1005/assets/104879166/e709ce02-59b9-408f-aa4d-
 ### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/8ef8232c-673d-4e03-8036-4c8717c52db6
 
+
+## 가변 저항을 사용하여 LED 밝기 조절
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/38a7654a-9bec-4612-acbf-fcd2dce4cc49)  
+### 코드 작성
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/fc781a0b-e930-4d6d-a801-ef6c38eca27c)  
+### 결과
+https://github.com/Kimsj1005/kimsj1005/assets/104879166/a380beb1-7c02-48cd-9989-44ffd106f6c9
+
