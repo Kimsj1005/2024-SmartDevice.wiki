@@ -5,14 +5,7 @@
 SVG 위치에 맞게 보드와 LED를 선으로 연결
 
 ### LED 점멸을 위한 코드 작성
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/7154c71d-8987-4233-a1b2-25d60c087ccf)  
 
-**const in ledPin = 4;** -> 4번핀에 연결되어있는 LED를 ledPin 이라는 변수에 할당시키기  
-**pinMode(ledPin, OUTPUT);** ->  
-**digitalWrite(ledPin, HIGHT);** -> LED 불 켜기  
-**delay(1000);** -> 1초 대기  
-**digitalWrite(ledPin, LOW);** -> LED 불 끄기  
-**delay(1000);** -> 1초 대기  
 
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/186aaa41-3136-4408-b8da-666060d8aab0
 
@@ -20,3 +13,5 @@ https://github.com/Kimsj1005/kimsj1005/assets/104879166/186aaa41-3136-4408-b8da-
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/192558e7-5a1a-405c-acaa-c2871a10bbe3)  
 
 ### 코드 작성
+![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/11debea3-07ec-46cd-94a5-589861d91d2a)  
+
