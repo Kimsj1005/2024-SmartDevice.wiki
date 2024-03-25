@@ -6,7 +6,7 @@ SVG 위치에 맞게 보드와 LED를 선으로 연결
 
 ### LED 점멸을 위한 코드 작성
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/a92e9eb1-ef4e-4ded-b053-243924f2420d)  
-
+### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/186aaa41-3136-4408-b8da-666060d8aab0
 
 ## 디지털 입력을 받아 LED를 켜고 끄기
