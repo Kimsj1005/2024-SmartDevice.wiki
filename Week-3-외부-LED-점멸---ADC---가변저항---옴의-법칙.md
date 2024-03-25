@@ -1,7 +1,22 @@
 ## 외부 LED 점멸
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/cf4902d2-87d1-4dd3-8a82-88c742ca0768)  
 ### 코드 작성
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/a92e9eb1-ef4e-4ded-b053-243924f2420d)  
+'''
+const int ledPin = 4;  // LED 핀 번호 설정
+
+void setup() {
+  // LED 핀을 출력으로 초기화
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(ledPin, HIGH); // ledPin에 HIGH값 쓰기
+  delay(1000);                // 1초 대기
+  digitalWrite(ledPin, LOW);  // ledPin에 LOW값 쓰기
+  delay(1000);                // 1초 대기
+}
+
+'''
 ### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/186aaa41-3136-4408-b8da-666060d8aab0
 
