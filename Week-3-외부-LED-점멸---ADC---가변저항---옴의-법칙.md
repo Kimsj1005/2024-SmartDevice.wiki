@@ -24,7 +24,28 @@ https://github.com/Kimsj1005/kimsj1005/assets/104879166/186aaa41-3136-4408-b8da-
 ## PWM으로 LED 밝기 변경
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/067e3ee4-a29d-48f0-9b9d-b86b2c97065a)  
 ### 코드 작성
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/06f487f9-9434-424b-8e4e-37047dd59fbc)  
+```
+const int ledPin = 4; // LED 핀 번호
+
+void setup() {
+  pinMode(ledPin, OUTPUT);  // LED 핀을 출력으로 초기화
+}
+
+void loop() {
+  for (int i = 0; i <= 255; i++) {
+    // PWM으로 LED 밝기 변경
+    analogWrite(ledPin, i);
+    delay(15);
+  }
+  // LED 밝기 감소
+  for (int i = 255; i>= 0; i --) {
+    // PWM으로 LED 밝기 변경
+    analogWrite(ledPin, i);
+    delay(15);
+  }
+}
+
+```
 ### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/e709ce02-59b9-408f-aa4d-3698481ac368
 
@@ -32,7 +53,32 @@ https://github.com/Kimsj1005/kimsj1005/assets/104879166/e709ce02-59b9-408f-aa4d-
 ## 디지털 입력을 받아 LED를 켜고 끄기
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/192558e7-5a1a-405c-acaa-c2871a10bbe3)  
 ### 코드 작성
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/11debea3-07ec-46cd-94a5-589861d91d2a)  
+```
+const int buttonPin = 33;   // 버튼 핀 번호
+const int ledPin = 4;       // LED 핀 번호
+int buttonState = 0;        // 버튼 상태를 읽기 위한 변수
+
+void setup() {
+  // LED 핀을 출력으로 초기화
+  pinMode(ledPin, OUTPUT);
+  // 푸시버튼 핀을 입력으로 초기화
+  pinMode(buttonPin, INPUT);
+}
+
+void loop() {
+  // 버튼의 상태를 읽기
+  buttonState = digitalRead(buttonPin);
+  // 버튼이 눌렸는지 확인 / 눌렸다면 buttonState는 LOW
+  if (buttonState == LOW) {
+    // LED 켜기
+    digitalWrite(ledPin, HIGH);
+  } else {
+    // LED 끄기
+    digitalWrite(ledPin, LOW);
+  }
+}
+
+```
 ### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/8ef8232c-673d-4e03-8036-4c8717c52db6
 
@@ -40,7 +86,27 @@ https://github.com/Kimsj1005/kimsj1005/assets/104879166/8ef8232c-673d-4e03-8036-
 ## 가변 저항을 사용하여 LED 밝기 조절
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/38a7654a-9bec-4612-acbf-fcd2dce4cc49)  
 ### 코드 작성
-![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/fc781a0b-e930-4d6d-a801-ef6c38eca27c)  
+```
+// 가변저항 모듈은 GPIO 34(아날로그 ADC1_CH6)에 연결
+const int potPin = 34;
+// LED 모듈은 GPIO 4에 연결
+const int ledPin = 4;
+// 가변저항 값을 저장하기 위한 변수
+int potValue = 0;
+
+void setup() {
+  pinMode(potPin, INPUT);
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  // 가변저항 값을 읽음
+  potValue = analogRead(potPin);
+  analogWrite(ledPin, map(potValue, 0, 4095, 0, 255));
+  delay(50);
+}
+
+```
 ### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/a380beb1-7c02-48cd-9989-44ffd106f6c9
 
