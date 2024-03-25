@@ -1,7 +1,7 @@
 ## 외부 LED 점멸
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/cf4902d2-87d1-4dd3-8a82-88c742ca0768)  
 ### 코드 작성
-'''
+```
 const int ledPin = 4;  // LED 핀 번호 설정
 
 void setup() {
@@ -16,7 +16,7 @@ void loop() {
   delay(1000);                // 1초 대기
 }
 
-'''
+```
 ### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/186aaa41-3136-4408-b8da-666060d8aab0
 
