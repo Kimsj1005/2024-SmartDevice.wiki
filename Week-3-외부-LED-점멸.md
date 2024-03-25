@@ -5,12 +5,14 @@
 ### 결과
 https://github.com/Kimsj1005/kimsj1005/assets/104879166/186aaa41-3136-4408-b8da-666060d8aab0
 
+
 ## PWM으로 LED 밝기 변경
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/067e3ee4-a29d-48f0-9b9d-b86b2c97065a)  
 ### 코드 작성
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/06f487f9-9434-424b-8e4e-37047dd59fbc)  
 ### 결과
-https://github.com/Kimsj1005/kimsj1005/assets/104879166/7c99dacf-aa1f-4587-a017-aedc50b3e298
+https://github.com/Kimsj1005/kimsj1005/assets/104879166/e709ce02-59b9-408f-aa4d-3698481ac368
+
 
 ## 디지털 입력을 받아 LED를 켜고 끄기
 ![image](https://github.com/Kimsj1005/kimsj1005/assets/104879166/192558e7-5a1a-405c-acaa-c2871a10bbe3)  
