@@ -80,3 +80,6 @@ void loop() {
 ![Screenshot_20240401_191026_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/2cb35ebc-a077-4798-83bb-c15b2bb54a3f)   
 ![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3d5ba223-14df-4dc1-a142-8b9d90cf4038)
 
+
+## BLE를 통해 RGB LED의 색 바꾸기
+![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/ee3974fc-bf56-4866-8f50-494edd3d105d)
