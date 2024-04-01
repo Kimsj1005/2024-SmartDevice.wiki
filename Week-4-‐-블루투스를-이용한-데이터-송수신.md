@@ -81,10 +81,13 @@ void loop() {
 ![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3d5ba223-14df-4dc1-a142-8b9d90cf4038)
 
 
+
+
+
 ## BLE를 통해 RGB LED의 색 바꾸기
 ![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/ee3974fc-bf56-4866-8f50-494edd3d105d)  
 
-### 코드 작성
+### RGB모듈 제어 코드 작성
 ```
 #define RED_PIN 4   // 빨간색 핀
 #define GREEN_PIN 15 // 초록색 핀
@@ -135,4 +138,6 @@ void loop() {
 ```
 
 ### 결과
-https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3bbd4378-1731-4f12-b90f-44f2780cb5d4  
+https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3bbd4378-1731-4f12-b90f-44f2780cb5d4
+
+### BLE통신을 이용한 RGB 제어
