@@ -140,7 +140,12 @@ void loop() {
 ### 결과
 https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3bbd4378-1731-4f12-b90f-44f2780cb5d4
 
-### BLE통신을 이용한 RGB 제어 코드 작성
+## BLE통신을 이용한 RGB 제어 코드 작성
+
+### 
+
+
+
 ```
 //라이브러리를 가져옵니다.
 #include <BLEDevice.h>
@@ -237,3 +242,5 @@ void loop() {
   delay(100);  // 알림 간격을 조절할 수 있습니다.
 }
 ```
+
+### 결과
