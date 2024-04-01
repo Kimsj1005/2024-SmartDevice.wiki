@@ -61,13 +61,13 @@ void loop() {
 }
 ```
 
-### 실행 전 안드로이드 앱 "Serial Bluetooth terminal"을 검색하여 설치
+#### 실행 전 안드로이드 앱 "Serial Bluetooth terminal"을 검색하여 설치
 ![Screenshot_20240401_185835_Google Play Store](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/a94f060b-4fa7-4e65-a6a7-da12b4fe4c17)
 
-### 스마트폰 블루투스 설정에서 "ESP32-BT-SlaveSj"을 찾아 등록
+#### 스마트폰 블루투스 설정에서 "ESP32-BT-SlaveSj"을 찾아 등록
 ![Screenshot_20240401_190217_Settings](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/640b1243-34f1-4299-9e97-d4dde2a212a3)
 
-### Serial Bluetooth terminal 앱에서 ESP32-BT-SlaveSj 에 연결
+#### Serial Bluetooth terminal 앱에서 ESP32-BT-SlaveSj 에 연결
 ![Screenshot_20240401_190400_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/c6d541c2-816f-475a-abcc-8c5d2a442b25)   
 ![Screenshot_20240401_190438_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/251f2fb0-fd46-4624-876b-c7927b272ddd)
 
@@ -142,10 +142,7 @@ https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3bbd4378-1731-4f1
 
 ## BLE통신을 이용한 RGB 제어 코드 작성
 
-### 
-
-
-
+### 코드 작성
 ```
 //라이브러리를 가져옵니다.
 #include <BLEDevice.h>
@@ -243,4 +240,23 @@ void loop() {
 }
 ```
 
+#### "nRF Connect for Mobile"을 검색하여 설치
+![Screenshot_20240401_215113_Google Play Store](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/ce88a0e5-4eef-43ea-a45d-512cff6c4cc8)
+
+#### 앱을 실행하여 SCAN하고 "RGB LED Control"에 CONNECT
+![Screenshot_20240401_215421_nRF Connect](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/99ace8b4-7ee1-45d3-896a-7fead1888e42)
+
+#### 맨 아래 Unknown Service의 UUID를 확인하고 클릭
+![Screenshot_20240401_215437_nRF Connect](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/ccb84c37-637e-4291-b7fb-6d288be742d5)
+
+#### 그 위 Unknown Characteristic옆 화살표 클릭
+![Screenshot_20240401_215441_nRF Connect](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/30206e7c-df44-46c2-a302-4917c37ef5c3)
+
+#### TEXT (UTF-8)로 설정, RGB값 입력 후 SEND
+![Screenshot_20240401_215453_nRF Connect](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/fee5715f-7479-48f8-9c7a-cb1d6f366192)
+
+
+
 ### 결과
+![20240401_215708](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/75416267-d34d-49be-96ad-615cbe1ec6e5)
+![20240401_215731](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/f80950d1-227c-40a4-9a00-dc96c0015bc8)
