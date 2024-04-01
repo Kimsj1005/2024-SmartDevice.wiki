@@ -18,6 +18,7 @@ IoT 장치들 간의 통신, 데이터 전송, 게이트웨이 연결 및 사용
 
 ## 블루투스 클래식 방식으로 스마트폰과 통신하기
 
+### 코드작성 (파일 -> 예제 -> BluetoothSerial -> SerialToSerialBT)
 ```
 // This example code is in the Public Domain (or CC0 licensed, at your option.)
 // By Evandro Copercini - 2018
@@ -28,7 +29,7 @@ IoT 장치들 간의 통신, 데이터 전송, 게이트웨이 연결 및 사용
 
 #include "BluetoothSerial.h"
 
-String device_name = "ESP32-BT-Slavesj";
+String device_name = "ESP32-BT-SlaveSj";
 
 // Check if Bluetooth is available
 #if !defined(CONFIG_BT_ENABLED) || !defined(CONFIG_BLUEDROID_ENABLED)
@@ -59,3 +60,13 @@ void loop() {
   delay(20);
 }
 ```
+
+### 실행 전 안드로이드 앱 "Serial Bluetooth terminal"을 검색하여 설치
+![Screenshot_20240401_185835_Google Play Store](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/a94f060b-4fa7-4e65-a6a7-da12b4fe4c17)
+
+### 스마트폰 블루투스 설정에서 "ESP32-BT-SlaveSj"을 찾아 등록
+![Screenshot_20240401_190217_Settings](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/640b1243-34f1-4299-9e97-d4dde2a212a3)
+
+### Serial Bluetooth terminal 앱에서 ESP32-BT-SlaveSj 에 연결
+![Screenshot_20240401_190400_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/c6d541c2-816f-475a-abcc-8c5d2a442b25)   
+![Screenshot_20240401_190438_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/251f2fb0-fd46-4624-876b-c7927b272ddd)
