@@ -70,3 +70,13 @@ void loop() {
 ### Serial Bluetooth terminal 앱에서 ESP32-BT-SlaveSj 에 연결
 ![Screenshot_20240401_190400_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/c6d541c2-816f-475a-abcc-8c5d2a442b25)   
 ![Screenshot_20240401_190438_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/251f2fb0-fd46-4624-876b-c7927b272ddd)
+
+### 결과
+#### ESP32 -> 스마트폰
+![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3f35142a-675e-4d2b-9c3f-04787181da2d)  
+![Screenshot_20240401_190943_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/c2e92e90-48a0-4522-bac3-49e6aaa1036e)
+
+#### 스마트폰 -> ESP32
+![Screenshot_20240401_191026_Serial Bluetooth Terminal](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/2cb35ebc-a077-4798-83bb-c15b2bb54a3f)   
+![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3d5ba223-14df-4dc1-a142-8b9d90cf4038)
+
