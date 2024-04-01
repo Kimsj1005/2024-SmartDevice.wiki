@@ -18,7 +18,7 @@ IoT 장치들 간의 통신, 데이터 전송, 게이트웨이 연결 및 사용
 
 ## 블루투스 클래식 방식으로 스마트폰과 통신하기
 
-### 코드작성 (파일 -> 예제 -> BluetoothSerial -> SerialToSerialBT)
+### 코드 작성 (파일 -> 예제 -> BluetoothSerial -> SerialToSerialBT)
 ```
 // This example code is in the Public Domain (or CC0 licensed, at your option.)
 // By Evandro Copercini - 2018
@@ -84,7 +84,7 @@ void loop() {
 ## BLE를 통해 RGB LED의 색 바꾸기
 ![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/ee3974fc-bf56-4866-8f50-494edd3d105d)  
 
-### 코드작성
+### 코드 작성
 ```
 #define RED_PIN 4   // 빨간색 핀
 #define GREEN_PIN 15 // 초록색 핀
@@ -133,3 +133,6 @@ void loop() {
   delay(1000);
 }
 ```
+
+### 결과
+https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/3bbd4378-1731-4f12-b90f-44f2780cb5d4  
