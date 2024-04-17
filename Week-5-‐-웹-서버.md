@@ -61,3 +61,37 @@ void loop() {
 시리얼 모니터에서 IP adress를 확인 후 접속  
 ![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/4bc25815-814b-407f-84cc-fc2428cea184)  
 ![Screenshot_20240417_155443_Chrome](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/cf9cfdb2-c8e0-4e0e-bc3c-885e83286983)
+
+
+
+## HTML을 이용하여 웹 페이지 꾸미기
+
+### 기존 코드에 html 추가하기
+```
+const char index_html[] PROGMEM = R"rawliteral(
+  <!DOCTYPE HTML>
+  <html>
+    <head>
+      <meta charset="utf-8">
+      <style>
+      </style>
+    </head>
+    <body>
+      <p style="color: blue; font-size: 90pt">Hello from ESP32!</p>
+      <p style="color: red; font-size: 45pt; text-decoration: underline">Hello from ESP32!!</p>
+      <p style="color: yellow; font-size: 45pt; text-decoration: overline; font-style: italic">Hello from ESP32!!!</p>
+    </body>
+    </html>
+)rawliteral";
+          // 파란색, 90pt Hello from ESP32! 를 출력하기
+          // 빨간색, 45pt, 밑줄 Hello from ESP32!! 를 출력하기
+          // 노란색, 45pt, 윗줄, 기울어진 Hello from ESP32!!! 를 출력하기
+```
+```
+void handleRoot() {
+  server.send(200, "text/html", index_html);
+}
+```
+
+### 결과
+![Screenshot_20240417_162432_Chrome](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/378913c1-622e-4684-8b81-5c6e68749673)
