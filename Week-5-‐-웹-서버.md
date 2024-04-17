@@ -58,4 +58,6 @@ void loop() {
 ```
 
 ### 결과
+시리얼 모니터에서 IP adress를 확인 후 접속  
+![image](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/4bc25815-814b-407f-84cc-fc2428cea184)  
 ![Screenshot_20240417_155443_Chrome](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/cf9cfdb2-c8e0-4e0e-bc3c-885e83286983)
