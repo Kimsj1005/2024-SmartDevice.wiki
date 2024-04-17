@@ -56,3 +56,6 @@ void loop() {
   server.handleClient();                         // 클라이언트의 요청을 처리합니다.
 }
 ```
+
+### 결과
+![Screenshot_20240417_155443_Chrome](https://github.com/Kimsj1005/2024-SmartDevice/assets/104879166/cf9cfdb2-c8e0-4e0e-bc3c-885e83286983)
