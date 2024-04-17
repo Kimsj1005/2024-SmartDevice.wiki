@@ -19,7 +19,7 @@
 #include <WebServer.h>   // WebServer 라이브러리를 포함합니다.
 
 const char* ssid = "Wi-Fi SSID";             // 연결할 Wi-Fi의 SSID를 입력합니다.
-const char* password = "PASSWORD";     // Wi-Fi의 비밀번호를 입력합니다.
+const char* password = "PASSWORD";      // Wi-Fi의 비밀번호를 입력합니다.
 
 WebServer server(80);                          // 포트 번호 80을 사용하여 WebServer 객체를 생성합니다.
 
